@@ -1,0 +1,20 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Signing keys and secrets - never commit these
+*.pfx
+*.p12
+*.key
+*.pem
+*.snk
+
+# Release archives and extracted test builds
+*.zip
+MacChanger-*-win-x64-test/
+
+# IDE and tooling
+.vs/
+*.user
+*.suo
